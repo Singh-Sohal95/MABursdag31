@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="no">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gratulerer med dagen – Roadtrip</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background: radial-gradient(circle at top, #1b1b2f, #0b0b10);
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(32px, 6vw, 56px);
+      letter-spacing: 1px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 40px 20px 30px;
+    }
+
+    .hero span {
+      color: #ffd24a;
+      font-weight: 700;
+      letter-spacing: 3px;
+      font-size: 14px;
+    }
+
+    .card {
+      max-width: 1000px;
+      margin: 0 auto 40px;
+      padding: 18px;
+      background: rgba(0,0,0,0.6);
+      border-radius: 22px;
+      box-shadow: 0 20px 60px rgba(0,0,0,.7);
+    }
+
+    img {
+      width: 100%;
+      border-radius: 16px;
+      display: block;
+    }
+
+    .info {
+      text-align: center;
+      margin-top: 18px;
+      font-size: 18px;
+      color: #ddd;
+    }
+
+    .route {
+      margin-top: 10px;
+      font-weight: 800;
+      color: #ffd24a;
+      letter-spacing: 2px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 18px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      background: #ffd24a;
+      color: #111;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .tickets {
+      background: #0f0f1c;
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    .ticket-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      justify-content: center;
+      margin-top: 30px;
+    }
+
+    .ticket {
+      width: 260px;
+      border: 3px dashed #ffd24a;
+      padding: 22px;
+      border-radius: 16px;
+      background: #000;
+    }
+
+    .ticket h3 {
+      margin: 0 0 10px;
+    }
+
+    /* Balloons */
+    .balloon {
+      position: fixed;
+      bottom: -120px;
+      width: 60px;
+      height: 80px;
+      border-radius: 50%;
+      opacity: 0.9;
+      animation: floatUp linear infinite;
+      z-index: 0;
+    }
+
+    @keyframes floatUp {
+      from { transform: translateY(0); }
+      to { transform: translateY(-120vh); }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- BALLOONS -->
+  <div class="balloon" style="left:10%; background:#ff4d6d; animation-duration:14s;"></div>
+  <div class="balloon" style="left:30%; background:#ffd24a; animation-duration:18s;"></div>
+  <div class="balloon" style="left:55%; background:#4dd6ff; animation-duration:16s;"></div>
+  <div class="balloon" style="left:75%; background:#7cff6b; animation-duration:20s;"></div>
+
+  <section class="hero">
+    <span>31-ÅRSGAVE</span>
+    <h1>Gratulerer med dagen! 🎉</h1>
+    <p>Vi skal på roadtrip.</p>
+  </section>
+
+  <div class="card">
+    <img src="gave.png" alt="Roadtrip til Nürburgring">
+    <div class="info">
+      Avreise: <b>21. mai</b> · Hjemme igjen: <b>25. mai</b>
+      <div class="route">ASKIM → NÜRBURGRING</div>
+      <a class="btn" href="#tickets">Se billetter 🎟️</a>
+    </div>
+  </div>
+
+  <section class="tickets" id="tickets">
+    <h2>Dette er inkludert</h2>
+
+    <div class="ticket-wrap">
+      <div class="ticket">
+        <h3>🏁 Nürburgring</h3>
+        <p>2 runder på Nordschleife</p>
+      </div>
+
+      <div class="ticket">
+        <h3>🏨 Overnatting</h3>
+        <p>Hotell (surprise)</p>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
